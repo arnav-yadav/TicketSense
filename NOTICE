@@ -1,0 +1,11 @@
+The MIT licence in LICENSE does not cover the following.
+
+Third-party material, used with its author's permission:
+  dev/labelled/, dev/unlabelled/ (and the copies in dev/splits/ and agent/data/seed.jsonl)
+  schema/
+  mock-tools/
+  eval/score.py, eval/run_dev.py, eval/requirements.txt
+
+Vendored libraries, under their own licences (agent/web/assets/vendor/):
+  GSAP and ScrollTrigger (https://gsap.com/standard-license)
+  Lenis (MIT)

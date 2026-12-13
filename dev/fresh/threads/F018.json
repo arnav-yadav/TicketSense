@@ -1,0 +1,25 @@
+{
+  "thread_id": "F018",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-16T09:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+918534136844",
+      "ts": "2027-01-16T09:10:00+05:30",
+      "type": "text",
+      "text": "Dzire ke brake bilkul kaam nahi kar rahe, pedal pura neeche chala jaata hai. Kal raat signal pe aage wali car mein lagte lagte bachi. MAIN ISKO CHALA NAHI SAKTA."
+    },
+    {
+      "id": "m2",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+918534136844",
+      "ts": "2027-01-16T09:14:00+05:30",
+      "type": "text",
+      "text": "aaj hi kisi ko bhejo gaadi uthane, Jayanagar 4th block. 11 baje se pehle please"
+    }
+  ]
+}

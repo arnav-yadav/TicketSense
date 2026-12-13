@@ -1,0 +1,41 @@
+{
+  "thread_id": "F008",
+  "expected": {
+    "customer_id": "C0098",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "Honda City",
+      "reg_number": "KA04VP1153"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-21",
+      "window": "afternoon"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0121A"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "second_phone",
+    "hidden_lead",
+    "dealer_replies",
+    "cross_channel"
+  ],
+  "notes": "Dealer-confirmed 19 M -> agle hafte Thursday = Thu 21; '4 baje ke baad' starts at 16:00 = afternoon. S0121A free. 6 days = medium. Dashcam = accessories. Second registered phone."
+}

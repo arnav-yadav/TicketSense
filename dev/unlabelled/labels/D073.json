@@ -1,0 +1,41 @@
+{
+  "thread_id": "D073",
+  "expected": {
+    "customer_id": "C0010",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Toyota Glanza",
+      "reg_number": "MH12KB1943"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange",
+      "evidence": [
+        "would you take the Glanza in exchange if I picked up something new from you?"
+      ]
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "two_vehicles",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Glanza named (job J57587 awaiting approval). Customer deadline 'by the weekend' from Tue 12 = Sat 16/Sun 17, 4-5 days -> medium. Trade-in of own car for new one -> exchange (new_car also defensible).",
+  "confidence": "medium"
+}

@@ -1,0 +1,40 @@
+{
+  "thread_id": "D075",
+  "expected": {
+    "customer_id": "C0069",
+    "intent": "cancel",
+    "vehicle": {
+      "model": "Tata Nexon",
+      "reg_number": "KA02NW8890"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange",
+      "evidence": [
+        "वैसे आपके यहाँ एक्सचेंज में इसका कितना मिल जाएगा?"
+      ]
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hindi",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Cancels 18 Jan booking with no new date -> cancel/low. Asks exchange value of own Nexon -> exchange lead.",
+  "confidence": "high"
+}

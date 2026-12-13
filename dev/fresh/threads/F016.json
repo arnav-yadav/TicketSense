@@ -1,0 +1,43 @@
+{
+  "thread_id": "F016",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-15T17:45:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916172403342",
+      "ts": "2027-01-13T10:15:00+05:30",
+      "type": "text",
+      "text": "Creta ka brake disc aur pads change hone the, 2 hafte ho gaye. Kab milegi?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916172403342",
+      "ts": "2027-01-13T10:30:00+05:30",
+      "type": "text",
+      "text": "Ma'am part order ho gaya hai, 2-3 din mein aa jayega."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916172403342",
+      "ts": "2027-01-15T17:35:00+05:30",
+      "type": "text",
+      "text": "2-3 din bole the, aaj bhi koi update nahi. Ab bas. Mere cousin lawyer hai, Monday ko legal notice bhej rahi hu aur consumer forum mein complaint bhi daalungi."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916172403342",
+      "ts": "2027-01-15T17:42:00+05:30",
+      "type": "text",
+      "text": "Ma'am please, service manager aapko abhi call kar rahe hai."
+    }
+  ]
+}

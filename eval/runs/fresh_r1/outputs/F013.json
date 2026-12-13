@@ -1,0 +1,44 @@
+{
+  "output": {
+    "thread_id": "F013",
+    "customer_id": "C0153",
+    "intent": "pickup_drop",
+    "vehicle": {
+      "model": "Mahindra Scorpio-N",
+      "reg_number": "KA05WB8948"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-15",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0115M",
+      "ticket_id": "T00013"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories",
+      "evidence": [
+        "360 डिग्री कैमरा लगवाना है"
+      ]
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 1999,
+      "completion_tokens": 249
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 3954,
+  "error": null
+}

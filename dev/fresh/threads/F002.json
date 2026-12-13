@@ -1,0 +1,52 @@
+{
+  "thread_id": "F002",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-13T18:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916661199090",
+      "ts": "2027-01-13T17:50:00+05:30",
+      "type": "text",
+      "text": "Creta ki servicing karwani hai, is Friday sham ko ho jayega?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916661199090",
+      "ts": "2027-01-13T18:02:00+05:30",
+      "type": "text",
+      "text": "Ji sir, Friday 15 evening available hai."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916661199090",
+      "ts": "2027-01-13T18:30:00+05:30",
+      "type": "text",
+      "text": "arre Friday nahi, Saturday sham ko rakh do. Fri ko office mein late hoga"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916661199090",
+      "ts": "2027-01-13T18:35:00+05:30",
+      "type": "text",
+      "text": "Sir Saturday evening full ho gaya hai. Saturday dopahar 2 baje ka slot hai."
+    },
+    {
+      "id": "m5",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916661199090",
+      "ts": "2027-01-13T18:39:00+05:30",
+      "type": "text",
+      "text": "dopahar nahi ho payega bhai.. dekhta hu"
+    }
+  ]
+}

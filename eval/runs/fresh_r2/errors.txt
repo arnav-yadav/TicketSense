@@ -1,0 +1,7 @@
+F003: requested_slot None!={'date': '2027-01-23', 'window': 'morning'}; booking ('not_needed', None)!=('awaiting_customer', None)
+F006: needs_human (abstain ok=True)
+F007: needs_human (abstain ok=True)
+F010: needs_human (abstain ok=True)
+F012: urgency low!=high; requested_slot None!={'date': '2027-01-14', 'window': 'evening'}; booking ('not_needed', None)!=('booked', 'S0114E')
+F019: intent payment_query!=complaint
+F029: vehicle.model Hyundai Creta!=None

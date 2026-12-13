@@ -1,0 +1,39 @@
+{
+  "output": {
+    "thread_id": "F014",
+    "customer_id": "C0178",
+    "intent": "complaint",
+    "vehicle": {
+      "model": "Hyundai Venue",
+      "reg_number": "KA53DT6613"
+    },
+    "issue_category": "ac",
+    "urgency": "low",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null,
+      "ticket_id": "T00014"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 2003,
+      "completion_tokens": 163
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 8017,
+  "error": null
+}

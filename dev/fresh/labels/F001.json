@@ -1,0 +1,38 @@
+{
+  "thread_id": "F001",
+  "expected": {
+    "customer_id": "C0017",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Kia Seltos",
+      "reg_number": "KA41KJ8099"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-14",
+      "window": "afternoon"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0114A"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "dealer_replies"
+  ],
+  "notes": "'Day after tomorrow, after lunch' from Tue 12 = Thu 14 A; accepted dealer offer; 2:30 = afternoon. S0114A has 1 free. 2 days = medium."
+}

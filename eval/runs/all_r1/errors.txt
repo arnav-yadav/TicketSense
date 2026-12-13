@@ -1,0 +1,9 @@
+D002: vehicle.model Maruti Baleno!=None; vehicle.reg_number KA04ZU9220!=None; needs_human (abstain ok=True)
+D020: intent payment_query!=complaint
+D021: issue_category other!=none
+D022: intent reschedule!=service_booking; issue_category none!=periodic_service
+D024: mood positive!=neutral
+D039: needs_human (abstain ok=True)
+D055: booking ('awaiting_customer', None)!=('booked', 'S0118E')
+D057: intent reschedule!=service_booking; issue_category none!=periodic_service
+D060: vehicle.model Maruti Baleno!=None; vehicle.reg_number KA53TR4260!=None; mood frustrated!=neutral; needs_human (abstain ok=True)

@@ -1,0 +1,44 @@
+{
+  "output": {
+    "thread_id": "D045",
+    "customer_id": null,
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "TS09EK4471"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-15",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0115E",
+      "ticket_id": "T00045"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories",
+      "evidence": [
+        "Looking for a dashcam and proper seat covers"
+      ]
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 2060,
+      "completion_tokens": 264
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 7331,
+  "error": null
+}

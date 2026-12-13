@@ -1,0 +1,35 @@
+{
+  "thread_id": "F014",
+  "expected": {
+    "customer_id": "C0178",
+    "intent": "complaint",
+    "vehicle": {
+      "model": "Hyundai Venue",
+      "reg_number": "KA53DT6613"
+    },
+    "issue_category": "ac",
+    "urgency": "low",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "Water in footwell since Tuesday's AC service = grievance about work done -> complaint, ac. 'Thoda pareshan' but polite = frustrated, no escalation. Will call next week, no deadline = low."
+}

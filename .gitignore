@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.env
+eval/outputs/
+.venv/
+node_modules/
+.env.*
+!.env.example
+*.sqlite
+*.db
+eval/cache/
+eval/runs/*/raw/
+.pytest_cache/
+.DS_Store
+
+# design skill working files (chrome profile, gate state)
+.taste-skill/
+.export-redact

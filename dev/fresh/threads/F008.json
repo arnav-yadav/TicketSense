@@ -1,0 +1,34 @@
+{
+  "thread_id": "F008",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-15T13:20:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "dealer",
+      "phone": "+918558758572",
+      "ts": "2027-01-12T17:00:00+05:30",
+      "type": "text",
+      "text": "Dear Tanvi, your Honda City KA04VP1153 is booked for service on 19-Jan, morning. - Northgate Motors Service"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919667176021",
+      "ts": "2027-01-15T13:05:00+05:30",
+      "type": "text",
+      "text": "Hi, Tanvi here, City wali (KA04VP1153). 19 ko ek wedding hai 😅 so agle hafte Thursday kar do pls, 4 baje ke baad aa paungi. Aur same visit mein ek dashcam bhi lagwana hai, front+rear wala, rate bata dena"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919667176021",
+      "ts": "2027-01-15T13:15:00+05:30",
+      "type": "text",
+      "text": "Noted ma'am, Thursday 21 Jan afternoon. Dashcam ka rate accessories team bhejegi."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "thread_id": "D080",
+  "expected": {
+    "customer_id": "C0019",
+    "intent": "insurance_renewal",
+    "vehicle": {
+      "model": "Honda City",
+      "reg_number": "MH12ZU7821"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "new_car",
+      "evidence": [
+        "wo nayi city hybrid pe kuch offer chal raha hai kya"
+      ]
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "voice_note",
+    "hidden_lead"
+  ],
+  "notes": "Spoken reg 'em aich one two zed yu seven eight two one' = MH12ZU7821. Insurance expired 6 Jan; customer's 'is hafte tak' -> medium (taken over expired DB date, which would give high). Offer on new City Hybrid -> new_car lead.",
+  "confidence": "medium"
+}

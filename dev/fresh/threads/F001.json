@@ -1,0 +1,34 @@
+{
+  "thread_id": "F001",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-12T10:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917621859204",
+      "ts": "2027-01-12T09:58:00+05:30",
+      "type": "text",
+      "text": "Hi, this is Vikram. My Seltos is due for its 40k service. Can I bring it in day after tomorrow, after lunch?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917621859204",
+      "ts": "2027-01-12T10:05:00+05:30",
+      "type": "text",
+      "text": "Good morning sir, Thursday 14th afternoon works. Shall I block it for you?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917621859204",
+      "ts": "2027-01-12T10:12:00+05:30",
+      "type": "text",
+      "text": "Yes please block it. I'll be there by 2:30."
+    }
+  ]
+}

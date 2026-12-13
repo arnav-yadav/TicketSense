@@ -1,0 +1,44 @@
+{
+  "thread_id": "D085",
+  "expected": {
+    "customer_id": "C0054",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Toyota Glanza",
+      "reg_number": "KA05YC7343"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-23",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "sunday",
+    "full_slot",
+    "slot_change",
+    "cross_channel",
+    "dealer_replies"
+  ],
+  "notes": "24 Jan is Sunday; customer moved to '23 subah' = Sat 23 morning, S0123M full (6/6) -> awaiting_customer, no alternative booked. 10 days -> low.",
+  "confidence": "high"
+}

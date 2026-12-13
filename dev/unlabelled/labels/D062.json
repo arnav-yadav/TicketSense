@@ -1,0 +1,40 @@
+{
+  "thread_id": "D062",
+  "expected": {
+    "customer_id": "C0023",
+    "intent": "pickup_drop",
+    "vehicle": {
+      "model": "Mahindra Scorpio-N",
+      "reg_number": "KA51RR1591"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "positive",
+    "requested_slot": {
+      "date": "2027-01-15",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0115E"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "Ready car (J96832), customer asks dealer to drop it 'aaj shaam 6-7 baje' = Fri 15 evening; S0115E free (1/3) -> booked per mechanical rule (policy silent on whether a drop uses a service slot). 'Great thanks!' -> positive.",
+  "confidence": "medium"
+}

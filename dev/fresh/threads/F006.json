@@ -1,0 +1,34 @@
+{
+  "thread_id": "F006",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-13T09:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918722096645",
+      "ts": "2027-01-13T09:20:00+05:30",
+      "type": "text",
+      "text": "Gud mrng.. creta ki service karwani h 27 ko"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918722096645",
+      "ts": "2027-01-13T09:28:00+05:30",
+      "type": "text",
+      "text": "Good morning sir, 27 Jan ko kaunsa time? Morning, afternoon ya evening?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918722096645",
+      "ts": "2027-01-13T09:35:00+05:30",
+      "type": "text",
+      "text": "abhi pakka nahi pata, office ka schedule dekh ke batata hu"
+    }
+  ]
+}

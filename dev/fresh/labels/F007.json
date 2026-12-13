@@ -1,0 +1,40 @@
+{
+  "thread_id": "F007",
+  "expected": {
+    "customer_id": "C0100",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": null,
+      "reg_number": null
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-19",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0119M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": true,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "two_vehicles",
+    "ambiguous",
+    "dealer_replies"
+  ],
+  "notes": "Owns i20 + Verna, car not named (dealer asked, no answer) -> vehicle null. Tue 19 M is clear and free, so still booked. 3 days = medium."
+}

@@ -1,0 +1,41 @@
+{
+  "thread_id": "D099",
+  "expected": {
+    "customer_id": "C0012",
+    "intent": "payment_query",
+    "vehicle": {
+      "model": "Hyundai Verna",
+      "reg_number": "KA51RJ7568"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange",
+      "evidence": [
+        "Btw what would I get for the Verna in exchange? Thinking of upgrading to something bigger this year."
+      ]
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "two_vehicles",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Verna named (ready J62620, pending 6,400): how much to pay / card -> payment_query. Exchange value of own Verna -> exchange lead. 'Great.' is not a thank-you -> neutral.",
+  "confidence": "high"
+}

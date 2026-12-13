@@ -1,0 +1,41 @@
+{
+  "output": {
+    "thread_id": "F003",
+    "customer_id": "C0116",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "TN09HT9310"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null,
+      "ticket_id": "T00003"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "new_car",
+      "evidence": [
+        "chhoti automatic dekh rahe hai. Swift AMT ka on-road price bhej dena"
+      ]
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 2059,
+      "completion_tokens": 267
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 4913,
+  "error": null
+}

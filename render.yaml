@@ -1,0 +1,15 @@
+# Render Blueprint: New > Blueprint in the Render dashboard, pick this repo, then paste the two keys.
+services:
+  - type: web
+    name: ticketsense
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./deploy/render/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_API_KEY              # Gemini (primary model)
+        sync: false
+      - key: LLM_FALLBACK2_API_KEY    # Groq (fallback model)
+        sync: false

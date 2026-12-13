@@ -1,0 +1,34 @@
+{
+  "thread_id": "F011",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-12T21:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916831276686",
+      "ts": "2027-01-11T10:00:00+05:30",
+      "type": "text",
+      "text": "Sir, Sonet service booked for Thu 14 Jan, evening."
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916831276686",
+      "ts": "2027-01-12T21:05:00+05:30",
+      "type": "text",
+      "text": "Thursday wali booking cancel kr do bhai. Sonet abhi bade bhaiya ke paas Pune mein hai. Chhote bhai ne last week aapke showroom se Nexon li hai, filhaal wahi chala raha hu. Baad mein dekhenge"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916831276686",
+      "ts": "2027-01-12T21:12:00+05:30",
+      "type": "text",
+      "text": "Cancelled sir. Nexon ki badhai chhote bhai ko! 🎉"
+    }
+  ]
+}

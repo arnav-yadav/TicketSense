@@ -1,0 +1,61 @@
+{
+  "thread_id": "F009",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-13T16:00:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918124927346",
+      "ts": "2027-01-11T12:00:00+05:30",
+      "type": "text",
+      "text": "Baleno service 20 ko subah, KA01XR2160"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918124927346",
+      "ts": "2027-01-11T12:10:00+05:30",
+      "type": "text",
+      "text": "Booked sir, Wed 20 Jan morning ✅"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918124927346",
+      "ts": "2027-01-13T15:30:00+05:30",
+      "type": "text",
+      "text": "Bhai 20 ko nahi ho payega, 22 tareekh sham ko shift kar do"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918124927346",
+      "ts": "2027-01-13T15:40:00+05:30",
+      "type": "text",
+      "text": "Sir 22 evening full hai, 22 morning ya afternoon de sakte hai"
+    },
+    {
+      "id": "m5",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918124927346",
+      "ts": "2027-01-13T15:52:00+05:30",
+      "type": "text",
+      "text": "nahi yaar din mein office hai, aur is mahine sab busy hai. 8 Feb Monday sham kar do phir"
+    },
+    {
+      "id": "m6",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918124927346",
+      "ts": "2027-01-13T15:58:00+05:30",
+      "type": "text",
+      "text": "Sir 6 Feb ke baad ki booking abhi open nahi hui hai. Next week message kijiye, tab tak 20 wala hold pe rakhte hai."
+    }
+  ]
+}

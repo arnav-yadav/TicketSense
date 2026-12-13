@@ -1,0 +1,107 @@
+/*
+  desk-theme.css: the two grades of the desk, shared by the landing page (/) and the cockpit (/app).
+
+  The grade is an attribute on <html>: data-grade="dark" (night yard, the default look) or
+  data-grade="light" (day desk, for a bright showroom). desk-theme.js switches it and remembers the
+  choice in localStorage under "desk-theme" ("dark" | "light"); with nothing stored the visitor's
+  prefers-color-scheme decides. Set the attribute before the first paint with the one-line head
+  script that desk-theme.js documents, so the wrong grade never flashes.
+
+  Load this file after any :root palette block, so the grade wins.
+
+  Token names (every one is set in both grades):
+    --desk-bg            page ground
+    --desk-surface       cards, panels, the nav menu (one step off the ground)
+    --desk-surface-2     a second step: selected rows, inputs, chips
+    --desk-line          hairlines and borders
+    --desk-ink           text people read (7:1 or more on bg and surface)
+    --desk-muted         labels, meta, timestamps (4.5:1 or more on bg and surface)
+    --desk-accent        the one accent: primary button, focus ring, links, "booked", evidence marks
+    --desk-accent-ink    text on a filled accent
+    --desk-accent-text   the accent used as text on the ground (4.5:1 or more)
+    --desk-accent-soft   a tint of the accent behind evidence spans and the selected row
+    --desk-warn          warnings only: injected text, awaiting customer (text, 4.5:1 or more)
+    --desk-warn-soft     its tint behind an injected span
+    --desk-danger        escalations: legal threat, safety risk, angry (text, 4.5:1 or more)
+    --desk-danger-soft   its tint
+    --desk-info          the vehicle named in a thread (the cockpit's blue underline)
+    --desk-info-soft     its tint
+    --desk-shadow        the one soft shadow under a raised window
+    --desk-font-display  headings          (Urbanist)
+    --desk-font-text     body and UI       (Urbanist)
+    --desk-font-mono     ids, plates, times (DM Mono)
+
+  The design kit's palette hooks (--p-*) are mapped from these, so every design-kit part (buttons, cards, grounds,
+  UI fragments) follows the grade without a second stylesheet. No violet anywhere.
+*/
+
+html, html[data-grade="dark"] {
+  color-scheme: dark;
+  --desk-bg: #0e1017;
+  --desk-surface: #151820;
+  --desk-surface-2: #1e212a;
+  --desk-line: #2a2e36;
+  --desk-ink: #f4f1ed;
+  --desk-muted: #999fa9;
+  --desk-accent: #56c9a2;
+  --desk-accent-ink: #0e1017;
+  --desk-accent-text: #75dbb6;
+  --desk-accent-soft: rgb(86 201 162 / 0.16);
+  --desk-warn: #f4ba87;
+  --desk-warn-soft: rgb(244 186 135 / 0.15);
+  --desk-danger: #ef8a80;
+  --desk-danger-soft: rgb(239 138 128 / 0.15);
+  --desk-info: #8fb4ff;
+  --desk-info-soft: rgb(143 180 255 / 0.14);
+  --desk-shadow: 0 24px 60px -28px rgb(0 0 0 / 0.7);
+
+  --p-bg: var(--desk-bg); --p-surface: var(--desk-surface); --p-ink: var(--desk-ink); --p-muted: var(--desk-muted);
+  --p-accent: var(--desk-accent); --p-accent-ink: var(--desk-accent-ink);
+  --p-action: var(--desk-accent); --p-action-ink: var(--desk-accent-ink);
+  --p-inv-bg: #f4f1ed; --p-inv-surface: #e1dfdc; --p-inv-ink: #0e1017; --p-inv-muted: #5a5b60;
+  --p-inv-accent: #0e1017; --p-inv-accent-ink: #f4f1ed; --p-inv-action: #0e1017; --p-inv-action-ink: #f4f1ed;
+}
+
+html[data-grade="light"] {
+  color-scheme: light;
+  --desk-bg: #f3efea;
+  --desk-surface: #e9e3da;
+  --desk-surface-2: #dfd8cd;
+  --desk-line: #d3cbbf;
+  --desk-ink: #15171d;
+  --desk-muted: #565c66;
+  --desk-accent: #00694d;
+  --desk-accent-ink: #ffffff;
+  --desk-accent-text: #00694d;
+  --desk-accent-soft: rgb(0 105 77 / 0.12);
+  --desk-warn: #8f4a0e;
+  --desk-warn-soft: rgb(214 128 52 / 0.16);
+  --desk-danger: #a8362a;
+  --desk-danger-soft: rgb(196 66 52 / 0.12);
+  --desk-info: #2a56a6;
+  --desk-info-soft: rgb(42 86 166 / 0.10);
+  --desk-shadow: 0 24px 60px -30px rgb(40 30 20 / 0.35);
+
+  --p-bg: var(--desk-bg); --p-surface: var(--desk-surface); --p-ink: var(--desk-ink); --p-muted: var(--desk-muted);
+  --p-accent: var(--desk-accent); --p-accent-ink: var(--desk-accent-ink);
+  --p-action: var(--desk-accent); --p-action-ink: var(--desk-accent-ink);
+  --p-inv-bg: #0e1017; --p-inv-surface: #151820; --p-inv-ink: #f4f1ed; --p-inv-muted: #999fa9;
+  --p-inv-accent: #56c9a2; --p-inv-accent-ink: #0e1017; --p-inv-action: #56c9a2; --p-inv-action-ink: #0e1017;
+}
+
+html {
+  --desk-font-display: "Urbanist", system-ui, sans-serif;
+  --desk-font-text: "Urbanist", system-ui, sans-serif;
+  --desk-font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* the toggle: one round 44px control with a sun and a moon; the icon shows the grade you switch to */
+.desk-grade { display: inline-grid; place-items: center; gap: var(--s-2, 8px); grid-auto-flow: column; min-width: 44px; height: 44px;
+  padding: 0 10px; border: 1px solid var(--line-strong, var(--desk-line)); border-radius: 999px; background: transparent;
+  color: var(--ink, var(--desk-ink)); cursor: pointer; font: 500 15px/1 var(--desk-font-text); }
+.desk-grade svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.desk-grade .desk-grade__moon, html[data-grade="dark"] .desk-grade .desk-grade__sun { display: block; }
+.desk-grade .desk-grade__sun, html[data-grade="dark"] .desk-grade .desk-grade__moon { display: none; }
+.desk-grade__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.desk-grade:hover { background: color-mix(in oklab, var(--ink, var(--desk-ink)) 7%, transparent); }
+.desk-grade:focus-visible { outline: 2px solid var(--action, var(--desk-accent)); outline-offset: 2px; }

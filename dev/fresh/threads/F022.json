@@ -1,0 +1,34 @@
+{
+  "thread_id": "F022",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-16T13:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916928533754",
+      "ts": "2027-01-16T12:55:00+05:30",
+      "type": "text",
+      "text": "Bhai Seltos ka part aaya ki nahi? 10 din ho gaye, roz cab le ke office jaa raha hu"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916928533754",
+      "ts": "2027-01-16T13:02:00+05:30",
+      "type": "text",
+      "text": "Sir part Tuesday tak aa jayega."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916928533754",
+      "ts": "2027-01-16T13:10:00+05:30",
+      "type": "text",
+      "text": "Tuesday ok. Sach bataun toh ye Seltos har saal kuch na kuch nikalti hai. Exchange mein iska kitna doge? Kuch naya dekhna padega ab"
+    }
+  ]
+}

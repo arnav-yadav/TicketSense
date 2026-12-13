@@ -1,0 +1,25 @@
+{
+  "thread_id": "F005",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-15T19:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918728884667",
+      "ts": "2027-01-15T19:12:00+05:30",
+      "type": "voice_note_transcript",
+      "text": "haan ji namaskar main Ramesh bol raha hoon Sonet wala wo aage ke dono tyre ekdum ghis gaye hai aur gaadi thoda left kheenchti hai toh tyre badalwane hai alignment bhi karwa dena aur do naye tyre ka kitna padega wo bhi bata dena aur haan parso subah aa jaun kya saade nau baje tak"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918728884667",
+      "ts": "2027-01-15T19:20:00+05:30",
+      "type": "text",
+      "text": "Sir parso Sunday hai, workshop band rahega. Monday subah ya kal Saturday dopahar ho sakta hai. Tyre ka rate brand pe depend karega, quote bhejte hai."
+    }
+  ]
+}

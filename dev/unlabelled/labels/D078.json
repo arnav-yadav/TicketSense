@@ -1,0 +1,41 @@
+{
+  "thread_id": "D078",
+  "expected": {
+    "customer_id": "C0016",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Maruti Baleno",
+      "reg_number": "KA41RY7390"
+    },
+    "issue_category": "brakes",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-14",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0114M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "slot_change",
+    "dealer_replies"
+  ],
+  "notes": "Brake squeal, brakes feel fine -> no safety escalation; category brakes (noise_vibration arguable). Final 'parso subah' from Tue 12 = Thu 14 morning, S0114M free (3/6) -> booked; 2 days -> medium.",
+  "confidence": "medium"
+}

@@ -1,0 +1,35 @@
+{
+  "thread_id": "F025",
+  "expected": {
+    "customer_id": "C0108",
+    "intent": "insurance_renewal",
+    "vehicle": {
+      "model": "Maruti Baleno",
+      "reg_number": "TN09ET9019"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "No customer deadline; DB expiry 22 Jan from Wed 13 = 9 days = low. Zero-dep add-on is part of the policy, not a lead."
+}

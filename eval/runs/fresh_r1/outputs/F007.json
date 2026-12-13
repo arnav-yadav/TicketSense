@@ -1,0 +1,42 @@
+{
+  "output": {
+    "thread_id": "F007",
+    "customer_id": "C0100",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": null,
+      "reg_number": null
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-19",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0119M",
+      "ticket_id": "T00007"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false,
+    "needs_human": true,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 1956,
+      "completion_tokens": 239
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 6037,
+  "error": null
+}

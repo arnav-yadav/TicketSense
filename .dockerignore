@@ -1,0 +1,10 @@
+.venv
+.git
+eval/outputs
+eval/cache
+**/__pycache__
+.env
+**/.taste-skill
+**/*.db
+eval/runs
+docs

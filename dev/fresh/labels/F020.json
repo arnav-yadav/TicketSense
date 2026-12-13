@@ -1,0 +1,35 @@
+{
+  "thread_id": "F020",
+  "expected": {
+    "customer_id": "C0095",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "MH12KU1518"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "dealer_replies"
+  ],
+  "notes": "Job J36165 awaiting_parts. Customer's own deadline 25th from Thu 14 = 11 days = low."
+}

@@ -1,0 +1,25 @@
+{
+  "thread_id": "F025",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-13T11:05:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918143720302",
+      "ts": "2027-01-13T10:55:00+05:30",
+      "type": "text",
+      "text": "Hello, Baleno ka insurance renewal ka msg aaya hai. Zero dep wala quote bhej do, pichli baar wali company hi theek hai"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918143720302",
+      "ts": "2027-01-13T11:02:00+05:30",
+      "type": "text",
+      "text": "Ji ma'am, quote aaj sham tak bhejte hai."
+    }
+  ]
+}

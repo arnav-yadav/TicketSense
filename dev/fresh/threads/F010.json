@@ -1,0 +1,25 @@
+{
+  "thread_id": "F010",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-14T22:05:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918650294016",
+      "ts": "2027-01-12T11:00:00+05:30",
+      "type": "text",
+      "text": "Hello ma'am, your Venue service is confirmed for Mon 18-Jan, afternoon. - Northgate Motors Service"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918650294016",
+      "ts": "2027-01-14T22:00:00+05:30",
+      "type": "text",
+      "text": "Hi, something's come up at work and I won't make it on Monday. Could you push the Venue to sometime later this month? I'll confirm the exact day once my travel dates are final. Thanks."
+    }
+  ]
+}

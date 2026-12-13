@@ -1,0 +1,36 @@
+{
+  "thread_id": "F022",
+  "expected": {
+    "customer_id": "C0018",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Kia Seltos",
+      "reg_number": "KA05ZH5311"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Job J58423 awaiting_parts. 10-day chase, polite = frustrated. Accepts dealer's Tuesday = dealer deadline -> low. Exchange value of own Seltos = exchange lead."
+}

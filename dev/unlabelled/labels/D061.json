@@ -1,0 +1,41 @@
+{
+  "thread_id": "D061",
+  "expected": {
+    "customer_id": "C0034",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "KA05GW6387"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "second_phone",
+    "unknown_phone",
+    "cross_channel",
+    "two_vehicles",
+    "dealer_replies"
+  ],
+  "notes": "Reg KA05GW6387 -> C0034 (friend's phone unknown); Creta with open job J78064. Customer deadline 'Saturday ko Coorg' = Sat 16 Jan, 2 days -> medium. Repeated chase -> frustrated (borderline neutral).",
+  "confidence": "medium"
+}

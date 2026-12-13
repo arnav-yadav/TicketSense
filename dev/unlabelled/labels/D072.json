@@ -1,0 +1,44 @@
+{
+  "thread_id": "D072",
+  "expected": {
+    "customer_id": "C0006",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "MG Hector",
+      "reg_number": "KA01BJ4628"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-18",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0118M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "hinglish",
+    "second_phone",
+    "cross_channel",
+    "slot_change",
+    "dealer_replies"
+  ],
+  "notes": "Dealer-confirmed 14 Jan booking moved to '18 ko, subah' = Mon 18 Jan morning, S0118M free (1/6) -> booked; 6 days -> medium. Office number is a listed second phone.",
+  "confidence": "high"
+}

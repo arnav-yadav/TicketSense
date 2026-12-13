@@ -1,0 +1,42 @@
+{
+  "thread_id": "D091",
+  "expected": {
+    "customer_id": "C0028",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "Toyota Innova Crysta",
+      "reg_number": "KA01SR5566"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-16",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "two_vehicles",
+    "full_slot",
+    "dealer_replies"
+  ],
+  "notes": "'Seltos wali nahi, Innova' -> Innova. Booked Thursday moved to 'Saturday shaam' = Sat 16 evening; S0116E full (3/3), afternoon declined -> awaiting_customer, no abstain. 4 days -> medium.",
+  "confidence": "high"
+}

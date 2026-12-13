@@ -1,0 +1,42 @@
+{
+  "thread_id": "D066",
+  "expected": {
+    "customer_id": "C0068",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": null,
+      "reg_number": null
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-21",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0121M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": true,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "voice_note",
+    "two_vehicles",
+    "ambiguous"
+  ],
+  "notes": "Two-car owner (Innova Crysta, Dzire), no car named and not a job/insurance case -> vehicle null, abstain. 'ikkees ko subah' = Thu 21 Jan morning, S0121M free (3/6) -> booked; 6 days -> medium.",
+  "confidence": "medium"
+}

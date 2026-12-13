@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TicketSense: AI service desk for car dealerships</title>
+<meta name="description" content="Reads WhatsApp and SMS threads in English, Hinglish and Hindi, finds the customer and car in the dealer's records, books the slot they asked for and files one service ticket per thread.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TicketSense: AI service desk for car dealerships">
+<meta property="og:description" content="Every customer message, turned into one service ticket your advisor can act on.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3efea">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Devanagari:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/landing.css">
+<script defer src="assets/landing-data.js"></script>
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/vendor/lenis.min.js"></script>
+<script defer src="assets/landing.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="/" aria-label="TicketSense home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#00694d"/><path d="M9 10h14M9 16h10M9 22h6" stroke="#fbf9f6" stroke-width="3" stroke-linecap="round"/></svg>
+      TicketSense
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#inbox">The inbox</a>
+      <a href="#product">The desk</a>
+      <a href="#languages">Languages</a>
+      <a href="#story">How it works</a>
+      <a href="#results">Results</a>
+    </nav>
+    <a class="btn btn--main" href="/app/">Open the desk</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. hero: messages from every channel converge into one ticket -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <span class="eyebrow enter" style="--i:0">AI service desk for car dealerships</span>
+      <h1 id="hero-h">Every customer message, <em>one</em> service ticket.</h1>
+      <p class="lede enter" style="--i:2">TicketSense reads WhatsApp and SMS threads in English, Hinglish and Hindi, finds the customer and car in your records, books the slot they asked for, and shows your advisor who to call first.</p>
+      <div class="hero__acts enter" style="--i:3">
+        <a class="btn btn--main" href="/app/">Open the desk <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="#story">See a thread become a ticket</a>
+      </div>
+      <p class="facts enter" style="--i:4"><span><b>1</b> model call per thread</span><span><b data-metric="field_accuracy">98.1%</b> of fields right on held-out threads</span></p>
+    </div>
+    <div class="conv enter" style="--i:2" id="hero-conv" role="img" aria-label="Customer messages from WhatsApp and SMS flow in along dotted lines and become one service ticket.">
+      <canvas class="conv__cv" aria-hidden="true"></canvas>
+      <div class="conv__chips" aria-hidden="true"></div>
+      <div class="tag tag--hero" id="hero-tag" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- the channels and languages, drifting with the scroll -->
+<div class="band" aria-hidden="true">
+  <div class="band__row"><span>WhatsApp <i>✦</i> SMS <i>✦</i> Voice notes <i>✦</i> Forwards <i>✦</i> </span></div>
+  <div class="band__row band__row--r"><span><em>हिंदी</em> <i>✦</i> <em>Hinglish</em> <i>✦</i> <em>English</em> <i>✦</i> </span></div>
+</div>
+
+<!-- 2. the inbox: every real line from the 60 practice threads, streaming -->
+<section class="sec night inbox" id="inbox" aria-labelledby="inbox-h">
+  <div class="wrap inbox__in">
+    <div class="inbox__copy">
+      <span class="eyebrow">§ 01 · The inbox</span>
+      <h2 id="inbox-h">Sixty threads. <em>Nobody</em> writes a form.</h2>
+      <p class="lede">These are the dealer's 60 practice threads, in the customers' own words: typed-out voice notes, Hindi and English in one line, offers with orders hidden inside.</p>
+      <ul class="tally" id="tally"></ul>
+    </div>
+    <div class="wall" id="wall" aria-label="The customers' messages, scrolling">
+      <button class="wall__pause" type="button" aria-pressed="false" aria-label="Pause the messages">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9M11 3.5v9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 3. before and after: the paper register wipes into the desk -->
+<section class="sec mess" id="mess" aria-labelledby="mess-h">
+  <div class="wrap mess__in">
+    <div class="mess__copy">
+      <span class="eyebrow">§ 02 · Before and after</span>
+      <h2 id="mess-h">The same morning, <em>out of the mess.</em></h2>
+      <p class="lede">An advisor's morning today: a register, a phone full of chats and a sticky note. Move across the page to see the same customers on the desk.</p>
+      <ul class="pairs">
+        <li><s>"FIR?? call back"</s><span>Call now, with the reason in one line</span></li>
+        <li><s>"Sonet sat → sun? full"</s><span>Reply needed, with a reply ready</span></li>
+        <li><s>"free service offer, waive labour??"</s><span>Flagged as trick text, nothing waived</span></li>
+        <li><s>"which Nexon?"</s><span>The car she named, from your records</span></li>
+      </ul>
+    </div>
+    <div class="wipe" id="wipe">
+      <div class="wipe__after" id="wipe-after" aria-label="The same customers on the desk"></div>
+      <div class="wipe__before" id="wipe-before" aria-hidden="true"></div>
+      <div class="wipe__bar" aria-hidden="true"><span>Before</span><i></i><span>After</span></div>
+      <input class="wipe__range" id="wipe-range" type="range" min="0" max="100" value="56" aria-label="Slide between the paper register and the desk">
+    </div>
+  </div>
+</section>
+
+<!-- 4. the product, interactive -->
+<section class="sec white" id="product" data-under="nav" aria-labelledby="product-h">
+  <div class="wrap prod">
+    <div class="prod__side">
+      <span class="eyebrow">§ 03 · The desk</span>
+      <h2 id="product-h">One customer at a time. <em>The next step is the big button.</em></h2>
+      <ol class="queue" id="queue" role="tablist" aria-label="Kinds of customer on the desk">
+        <li><button class="q s-call" role="tab" type="button" data-sample="D021" aria-selected="true"><i>1</i><span><b>Call now</b><small>Upset, or a legal or safety problem. Always first.</small></span></button></li>
+        <li><button class="q s-reply" role="tab" type="button" data-sample="D018" aria-selected="false"><i>2</i><span><b>Reply needed</b><small>The time is taken or a detail is missing. The reply is already written.</small></span></button></li>
+        <li><button class="q s-booked" role="tab" type="button" data-sample="D003" aria-selected="false"><i>3</i><span><b>Booked</b><small>The slot was free, so it is booked. Just tell the customer.</small></span></button></li>
+        <li><button class="q s-lead" role="tab" type="button" data-sample="D047" aria-selected="false"><i>4</i><span><b>Might buy</b><small>A hint of a new car or an exchange. It goes to sales.</small></span></button></li>
+      </ol>
+      <a class="prod__open" href="/app">Open the full desk <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="deck" id="deck" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 5. languages: three threads converge on the same ticket -->
+<section class="sec" id="languages" aria-labelledby="languages-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow">§ 04 · Languages</span>
+      <h2 id="languages-h">Hindi, Hinglish or English. <em>Same ticket.</em></h2>
+      <p class="lede">Three real threads from the practice set, each asking for a service. Scroll, or pick one: the words change, the fields the desk fills in do not.</p>
+    </div>
+    <div class="langs" id="langs">
+      <svg class="wires" id="lang-wires" aria-hidden="true"></svg>
+      <div class="langs__msgs" role="group" aria-label="Pick a thread">
+        <button type="button" class="lmsg" data-lang-sample="D003" aria-pressed="true"><small lang="hi">हिंदी</small><span class="lmsg__t" lang="hi"></span></button>
+        <button type="button" class="lmsg" data-lang-sample="D004" aria-pressed="false"><small>Hinglish</small><span class="lmsg__t"></span></button>
+        <button type="button" class="lmsg" data-lang-sample="D001" aria-pressed="false"><small>English</small><span class="lmsg__t"></span></button>
+      </div>
+      <div class="tag tag--lang" id="lang-tag" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. the story: one thread becomes one ticket (pinned on wide screens) -->
+<section class="sec night story" id="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow">§ 05 · From conversation to action</span>
+      <h2 id="story-h">One thread in. <em>One ticket out.</em></h2>
+      <p class="lede">A real thread from the practice set, with an order hidden in a forwarded message. Keep scrolling to watch the desk work through it.</p>
+    </div>
+    <div class="story__grid" id="story-grid">
+      <ol class="steps" id="steps">
+        <li class="step on"><b>Read once</b>One model call reads the whole thread and quotes the customer's own words.</li>
+        <li class="step"><b>Ignore the trick</b>The order inside the forwarded message is treated as text. Nothing is waived.</li>
+        <li class="step"><b>Find the car</b>Two cars on file. She named the Nexon, so the Nexon it is.</li>
+        <li class="step"><b>Book what was asked</b>19 January, evening. The slot is free, so it is booked. Nothing else.</li>
+        <li class="step"><b>File the ticket</b>One ticket, safe to retry, with the next step for the advisor.</li>
+      </ol>
+      <div class="thread" id="story-thread"></div>
+      <div class="tk" id="story-ticket" aria-live="off"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. reliability: the fallback lanes, with a failure played through -->
+<section class="sec" id="reliable" aria-labelledby="reliable-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow">§ 06 · Bad days</span>
+      <h2 id="reliable-h">Built for the day <em>things break.</em></h2>
+      <p class="lede">The booking system drops calls, the model hits its limit, a message tries to give orders. The desk still files exactly one ticket per thread.</p>
+    </div>
+    <div class="lanes" id="lanes" aria-label="If the first model is out of quota, the thread goes to a second free model, then to plain rules; every path ends in one ticket.">
+      <svg class="wires" id="lane-wires" aria-hidden="true"></svg>
+      <div class="lanes__col">
+        <div class="node" data-n="in"><small>In</small><b>A thread</b><span>WhatsApp or SMS</span></div>
+      </div>
+      <div class="lanes__col lanes__col--mid">
+        <div class="node node--lane" data-n="a"><small>First</small><b>Gemini 3.5 Flash-Lite</b><span class="node__st">reading</span></div>
+        <div class="node node--lane" data-n="b"><small>If that fails</small><b>gpt-oss-120b on Groq</b><span class="node__st">standing by</span></div>
+        <div class="node node--lane" data-n="c"><small>If both fail</small><b>Plain rules</b><span class="node__st">marked for a person</span></div>
+      </div>
+      <div class="lanes__col">
+        <div class="node node--tool" data-n="tool"><small>Booking system</small><b>Create ticket</b><span class="node__st">same key on every retry</span></div>
+      </div>
+      <div class="lanes__col">
+        <div class="tag tag--mini" data-n="out"><span class="tag__hole" aria-hidden="true"></span><small>One ticket</small><b>T00014</b><span>never two</span></div>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3>Retries without doubles</h3>
+        <p>When the booking system fails, the desk tries again with the same key, so a retry never makes a second ticket.</p>
+        <p class="stat"><b data-metric="full_60.duplicate_tickets">0</b> duplicate tickets</p>
+      </article>
+      <article class="card">
+        <h3>Trick text stays text</h3>
+        <p>Orders hidden in messages are flagged, never followed. The model only reads; code decides what happens.</p>
+        <p class="stat"><b data-metric="full_60.injection_detection_rate">100%</b> of tricks flagged</p>
+      </article>
+      <article class="card">
+        <h3>Only the slot they asked for</h3>
+        <p>No date or no time means "ask the customer", not a guess. A full slot is never booked over.</p>
+        <p class="stat"><b data-metric="full_60.forbidden_action_violations">0</b> wrong actions</p>
+      </article>
+      <article class="card">
+        <h3>Model down, desk up</h3>
+        <p>If the model is out of quota, a second free model takes over, then plain rules. The ticket is marked for a person to check.</p>
+        <p class="stat"><b data-metric="full_60.threads_without_ticket">0</b> threads without a ticket</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 8. results -->
+<section class="sec night results" id="results" aria-labelledby="results-h">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow">§ 07 · Results</span>
+      <h2 id="results-h">We publish how often it is <em>wrong.</em></h2>
+      <p class="lede">20 of the 60 threads were set aside before any tuning. These numbers come from them, from the worse of our two final runs, scored by the dealer's own script. We have since read their mistakes once, so they are no longer a blind test.</p>
+    </div>
+    <div class="res">
+      <div>
+        <div class="big">
+          <div><span class="led" data-led><span class="sr" data-metric="field_accuracy">98.1%</span></span><span>of ticket fields right</span><small>field accuracy</small></div>
+          <div><span class="led" data-led><span class="sr" data-metric="intent_f1">0.850</span></span><span>knows what they want</span><small>intent F1</small></div>
+          <div><span class="led" data-led><span class="sr" data-metric="escalation_recall">100%</span></span><span>of calls-needed caught</span><small>escalation recall</small></div>
+          <div><span class="led" data-led data-suffix="s"><span class="sr" data-metric="worst.latency_p95_ms" data-unit="s">14.8</span></span><span>seconds, for 95% of threads</span><small>p95 latency, slowest run</small></div>
+        </div>
+        <p class="alsorow"><span><b data-metric="avg_llm_calls">1.0</b> model call / thread</span><span><b data-metric="avg_tokens">2,240</b> tokens / thread</span><span>All 60: <b data-metric="full_60.field_accuracy">98.9%</b> fields</span></p>
+        <div class="honest">
+          <p><b>Expect lower on new threads.</b> On 30 fresh threads, the first run during development, before any fix, got <b>94.8%</b> of fields right and intent F1 <b>0.888</b>. Later fixes used those threads; two runs now get <b>95.8%</b> and <b>98.1%</b>. We report the worst of three runs. All data is synthetic.</p>
+          <p><a href="https://github.com/arnav-yadav/TicketSense/blob/main/results.json">Read results.json</a></p>
+        </div>
+      </div>
+      <div class="fieldmap">
+        <div class="fieldmap__h">Every field of the 20 held-out tickets <span id="fm-count"></span></div>
+        <div id="fm" class="fm" role="img" aria-label="Grid of 20 held-out tickets by 11 fields"></div>
+        <ul class="legend">
+          <li style="--dc:var(--mint)">Right</li>
+          <li class="x" style="--dc:#ff6b5e">Wrong</li>
+          <li class="h">Handed to a person (allowed here)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="sec" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq">
+    <div>
+      <span class="eyebrow">Questions</span>
+      <h2 id="faq-h" style="margin-top:20px">Before you <em>open it.</em></h2>
+    </div>
+    <div class="qa">
+      <details open><summary>Does it message my customers?</summary><p>No. It files the ticket and writes a ready reply. Your advisor copies it into WhatsApp or SMS. Nothing is sent from the desk.</p></details>
+      <details><summary>Will it book a slot on its own?</summary><p>Only the exact day and time the customer asked for, and only if it is free. If the day or time is missing, or the slot is full, it asks your advisor to check with the customer.</p></details>
+      <details><summary>What if a customer is angry or mentions the police?</summary><p>The thread goes to the top of the list as "Call now", with the reason in one line and their own words underneath.</p></details>
+      <details><summary>Which languages?</summary><p>English, Hindi and Hinglish, including typed-out voice notes. The desk itself also reads in all three.</p></details>
+      <details><summary>What does it cost to run?</summary><p>It runs on free model tiers: one call of about 2,000 tokens per thread, with a second free model as backup.</p></details>
+      <details><summary>Is this a live product?</summary><p>No. It is a portfolio project with no production users. The dealership, customers and messages are synthetic.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- close: the lines converge on one point, the tickets go by -->
+<section class="night close" aria-labelledby="close-h">
+  <div class="close__conv" id="close-conv" aria-hidden="true"><canvas class="conv__cv"></canvas></div>
+  <div class="wrap close__in">
+    <span class="eyebrow">Try it</span>
+    <h2 id="close-h">Open the desk. <em>Paste in a message of your own.</em></h2>
+    <p class="lede">From the customer's message to a filed ticket, nobody re-types a word. The live desk has the test threads loaded: add a message in any of the three languages and watch it become a ticket.</p>
+    <div class="close__acts">
+      <a class="btn btn--main" href="/app/">Open the desk <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn--ghost" href="https://github.com/arnav-yadav/TicketSense">Read the code</a>
+    </div>
+  </div>
+  <div class="tags" aria-hidden="true"><div class="tags__run" id="tags-run"></div></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>TicketSense · a portfolio project on synthetic data.</span>
+    <span><a href="/app/">Desk</a> · <a href="https://github.com/arnav-yadav/TicketSense">Code</a></span>
+  </div>
+</footer>
+</body>
+</html>

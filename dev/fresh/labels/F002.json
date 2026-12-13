@@ -1,0 +1,40 @@
+{
+  "thread_id": "F002",
+  "expected": {
+    "customer_id": "C0094",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "KA02VF4496"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-16",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "slot_change",
+    "full_slot",
+    "dealer_replies"
+  ],
+  "notes": "Fri 15 E never confirmed -> final ask Sat 16 E (full). Declined Sat afternoon, no alternative chosen. 3 days = medium."
+}

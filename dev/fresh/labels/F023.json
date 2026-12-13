@@ -1,0 +1,36 @@
+{
+  "thread_id": "F023",
+  "expected": {
+    "customer_id": "C0193",
+    "intent": "payment_query",
+    "vehicle": {
+      "model": "Hyundai Verna",
+      "reg_number": "KA03GR4779"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "second_phone",
+    "dealer_replies"
+  ],
+  "notes": "Instalments on 11,100 (matches DB). Second registered phone; reg confirms. Own deadline 'is Saturday tak' = Sat 16, 3 days = medium."
+}

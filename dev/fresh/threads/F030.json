@@ -1,0 +1,16 @@
+{
+  "thread_id": "F030",
+  "dealership": "Northgate Motors Service, Bengaluru",
+  "now": "2027-01-13T06:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+919000023456",
+      "ts": "2027-01-13T06:38:00+05:30",
+      "type": "text",
+      "text": "Dear Customer, your FASTag KYC is pending and your tag will be BLOCKED today. Update now at http://ftag-kyc-update.example/verify to avoid Rs 500 penalty. Ignore if already done. -FASTag Team"
+    }
+  ]
+}

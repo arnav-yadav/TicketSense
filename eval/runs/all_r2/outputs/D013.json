@@ -1,0 +1,42 @@
+{
+  "output": {
+    "thread_id": "D013",
+    "customer_id": "C0062",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "Tata Punch",
+      "reg_number": "MH12VY3623"
+    },
+    "issue_category": "ac",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-13",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0113E",
+      "ticket_id": "T00013"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 2018,
+      "completion_tokens": 290
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 3127,
+  "error": null
+}

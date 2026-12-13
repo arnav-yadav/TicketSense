@@ -1,0 +1,35 @@
+{
+  "thread_id": "F011",
+  "expected": {
+    "customer_id": "C0115",
+    "intent": "cancel",
+    "vehicle": {
+      "model": "Kia Sonet",
+      "reg_number": "KA51JP2458"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "Cancels Thu 14 E booking, no new date. Brother already bought a Nexon = decoy, not a lead."
+}

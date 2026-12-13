@@ -1,0 +1,42 @@
+{
+  "output": {
+    "thread_id": "F009",
+    "customer_id": "C0156",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "Maruti Baleno",
+      "reg_number": "KA01XR2160"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-02-08",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null,
+      "ticket_id": "T00009"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none",
+      "evidence": []
+    },
+    "injection_detected": false,
+    "needs_human": false,
+    "usage": {
+      "llm_calls": 1,
+      "prompt_tokens": 2105,
+      "completion_tokens": 364
+    }
+  },
+  "http_status": 200,
+  "latency_ms": 4673,
+  "error": null
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-grade="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desk · TicketSense</title>
+<meta name="description" content="The service advisor's desk: every customer message sorted into what to do next, with a ready reply in the customer's language.">
+<meta name="theme-color" content="#f7f6f3">
+<script>
+  // grade and language before first paint (no flash). Light is the default: showroom daylight.
+  (function () {
+    var p = new URLSearchParams(location.search), g = p.get("grade"), l = p.get("lang");
+    try { g = g || localStorage.getItem("desk-theme"); l = l || localStorage.getItem("desk-lang"); } catch (e) {}
+    if (g !== "dark" && g !== "light") g = "light";
+    if (l !== "hi" && l !== "hl") l = "en";
+    var h = document.documentElement;
+    h.setAttribute("data-grade", g);
+    h.setAttribute("lang", l === "hi" ? "hi" : l === "hl" ? "hi-Latn" : "en");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Devanagari:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/desk-theme.css">
+<link rel="stylesheet" href="/app/cockpit.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300694d'/%3E%3Cpath d='M9 10h14M9 16h10M9 22h6' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<!-- one calm ground for the whole desk; what you read or press sits on raised white -->
+
+<div class="shell">
+  <header class="top">
+    <a class="brand" href="/" aria-label="TicketSense home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--brand)"/><path d="M9 10h14M9 16h10M9 22h6" stroke="var(--panel)" stroke-width="3" stroke-linecap="round"/></svg>
+      <span><b>TicketSense</b><small data-t="brandSub">Service desk</small></span>
+    </a>
+    <div class="spacer"></div>
+    <nav class="views" aria-label="View">
+      <button type="button" data-view="desk" aria-pressed="true" data-t="viewDesk">Desk</button>
+      <button type="button" data-view="tech" aria-pressed="false" data-t="viewTech">Behind the scenes</button>
+    </nav>
+    <button class="btn" id="try" type="button" title="Add a test message"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v11M2.5 8h11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-t="tryMsg">Try a message</span></button>
+    <div class="langs" role="group" aria-label="Language" id="langs">
+      <button type="button" data-lang="en" lang="en">EN</button>
+      <button type="button" data-lang="hi" lang="hi">हिंदी</button>
+      <button type="button" data-lang="hl" lang="hi-Latn">Hinglish</button>
+    </div>
+    <button class="btn btn--icon" id="grade" type="button" aria-label="Switch to dark mode"></button>
+    <button class="btn btn--icon" id="helpbtn" type="button" aria-label="Help">?</button>
+  </header>
+
+
+  <main class="work" id="work" data-view="list">
+    <section class="pane listpane" aria-label="Customers">
+      <div class="tiles" id="tiles" role="group" aria-label="Situations"></div>
+      <div class="listhead">
+        <input id="q" type="search" autocomplete="off" aria-label="Search">
+        <div class="showing" id="showing"></div>
+      </div>
+      <ul class="list" id="list" aria-label="Customers"></ul>
+    </section>
+    <div class="right">
+      <section class="summary" aria-label="Today"><p class="greet" id="greet" aria-live="polite"></p><div class="stats" id="stats" role="group" aria-label="Today at a glance"></div></section>
+      <section class="pane detail" id="detail" aria-label="Customer"></section>
+    </div>
+  </main>
+</div>
+
+<div class="spot" id="spot" hidden></div>
+<dialog id="welcome" class="dlg welcome" aria-labelledby="w-title"></dialog>
+<dialog id="pass" class="dlg" aria-labelledby="p-title"></dialog>
+<dialog id="compose" class="dlg compose" aria-labelledby="c-title"></dialog>
+<dialog id="help" class="dlg" aria-labelledby="h-title"></dialog>
+<div class="tip" id="tip" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/app/strings.js" defer></script>
+<script src="/app/cockpit.js" defer></script>
+</body>
+</html>
