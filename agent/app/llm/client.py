@@ -44,14 +44,16 @@ class Target:
     provider: str
     model: str
     api_key: str
+    slot: str = ""   # "#2" for a second key on the same model, so each key has its own quota breaker
 
     @property
     def name(self):
-        return f"{self.provider}:{self.model}"
+        return f"{self.provider}:{self.model}{self.slot}"
 
 
 def targets_from_env() -> list[Target]:
-    """Primary, then same-provider fallback model, then optional second provider."""
+    """Primary, then same-provider fallback model, then an optional third target: another provider, or a
+    second key."""
     p, m, k = os.getenv("LLM_PROVIDER", ""), os.getenv("LLM_MODEL", ""), os.getenv("LLM_API_KEY", "")
     if not k and p != "ollama":   # no key: run rules-only instead of failing every request
         p = ""
@@ -61,7 +63,8 @@ def targets_from_env() -> list[Target]:
     p2, m2, k2 = (os.getenv("LLM_FALLBACK2_PROVIDER"), os.getenv("LLM_FALLBACK2_MODEL"),
                   os.getenv("LLM_FALLBACK2_API_KEY"))
     if p2 and m2 and k2:
-        out.append(Target(p2, m2, k2))
+        twin = any((t.provider, t.model) == (p2, m2) for t in out)
+        out.append(Target(p2, m2, k2, "#2" if twin else ""))
     return out
 
 

@@ -9,7 +9,7 @@ One structured LLM call per thread extracts facts and verbatim quotes. It never 
 ## Failures
 - **Rate limits.** Requests are paced per model. A per-minute 429 is waited out only if the wait fits the thread's time budget; a per-day 429 opens a circuit breaker.
 - **Timeouts.** Each model attempt is capped at 25 s, then the fallback takes over.
-- **Fallback.** Second provider, then rules only. A rules-only ticket is marked `degraded` and still filed.
+- **Fallback.** A second target, then rules only. The results were measured with Groq as that target; the hosted demo uses a second Gemini key, which covers a spent quota but not a Gemini outage. A rules-only ticket is marked `degraded` and still filed.
 - **Tools.** Calls retry with backoff until a per-thread deadline, with one Idempotency-Key per thread. A ticket the server never confirms goes to a person and is never shown as booked.
 
 ## Keyword nets

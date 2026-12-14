@@ -74,7 +74,7 @@ pytest -q
 ## Deploy (Render, free plan)
 1. Push the repo to GitHub.
 2. In Render: **New > Blueprint**, pick the repo. [render.yaml](render.yaml) defines one Docker web service running the agent and the mock tools.
-3. Paste `LLM_API_KEY` (Gemini) and `LLM_FALLBACK2_API_KEY` (Groq) when asked.
+3. Paste two Gemini keys from separate Google projects when asked: `LLM_API_KEY` and, as the fallback, `LLM_FALLBACK2_API_KEY`.
 
 The free plan sleeps after 15 minutes without traffic, so the first visit afterwards takes about a minute. The disk is not persistent: tickets created on the demo are cleared on every restart.
 

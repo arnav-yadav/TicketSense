@@ -11,5 +11,5 @@ services:
     envVars:
       - key: LLM_API_KEY              # Gemini (primary model)
         sync: false
-      - key: LLM_FALLBACK2_API_KEY    # Groq (fallback model)
+      - key: LLM_FALLBACK2_API_KEY    # fallback: a Gemini key from a second Google project
         sync: false

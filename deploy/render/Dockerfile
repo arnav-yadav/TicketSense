@@ -17,7 +17,7 @@ COPY results.json ./results.json
 COPY deploy/render/start.sh /srv/start.sh
 ENV MOCK_TOOLS_URL=http://127.0.0.1:8081 DESK_DB=/tmp/desk.db PORT=10000 \
     LLM_PROVIDER=gemini LLM_MODEL=gemini-3.5-flash-lite \
-    LLM_FALLBACK2_PROVIDER=groq LLM_FALLBACK2_MODEL=openai/gpt-oss-120b
+    LLM_FALLBACK2_PROVIDER=gemini LLM_FALLBACK2_MODEL=gemini-3.5-flash-lite
 USER user
 EXPOSE 10000
 CMD ["sh", "/srv/start.sh"]

@@ -199,3 +199,25 @@ def test_no_key_means_no_target(monkeypatch):
     assert C.targets_from_env() == []                       # the agent runs rules-only
     monkeypatch.setenv("LLM_PROVIDER", "ollama")
     assert [t.provider for t in C.targets_from_env()] == ["ollama"]   # a local model needs no key
+
+
+async def test_second_key_on_the_same_model_survives_a_spent_first_key(monkeypatch):
+    """Two Gemini keys: a per-day 429 on the first must not open the breaker for the second."""
+    for k, v in {"LLM_PROVIDER": "gemini", "LLM_MODEL": "m", "LLM_API_KEY": "key-one", "LLM_FALLBACK_MODEL": "",
+                 "LLM_FALLBACK2_PROVIDER": "gemini", "LLM_FALLBACK2_MODEL": "m",
+                 "LLM_FALLBACK2_API_KEY": "key-two"}.items():
+        monkeypatch.setenv(k, v)
+    used = []
+
+    async def handler(req):
+        used.append(req.headers["authorization"].split()[-1])
+        if used[-1] == "key-one":
+            return httpx.Response(429, json={"error": {"message": "quota exceeded: requests per day"}})
+        return completion(json.dumps(GOOD), "m")
+
+    async with make(handler) as h:
+        reader = LLMReader(h, Breaker(rpm=6000), C.targets_from_env())
+        for _ in range(2):
+            ext, _u = await reader(THREAD, time.monotonic() + 60)
+            assert ext.source == "llm"
+    assert used == ["key-one", "key-two", "key-two"]   # the spent key is not retried
