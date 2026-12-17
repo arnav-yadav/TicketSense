@@ -4,7 +4,7 @@ A multilingual WhatsApp-to-ticket triage agent for car dealership service desks.
 
 `POST /process` takes one customer thread (WhatsApp or SMS, including voice-note transcripts and forwarded messages, in English, Hinglish or Hindi) and returns one service ticket. It identifies the customer and car, books the slot they asked for, flags escalations, sales leads and prompt injection, and files exactly one ticket with the dealership's tool server. The same service hosts an advisor cockpit at `/app` and a landing page at `/`.
 
-**Live demo:** [ticketsense-tzib.onrender.com](https://ticketsense-tzib.onrender.com) ([cockpit](https://ticketsense-tzib.onrender.com/app/)). It runs on a free plan, so the first visit after a quiet spell takes about a minute.
+**Live demo:** [arnav-yadav-ticketsense.hf.space](https://arnav-yadav-ticketsense.hf.space) ([cockpit](https://arnav-yadav-ticketsense.hf.space/app/)). It sleeps when nobody is using it, so the first visit after a quiet spell can take a minute or so.
 
 **This is a portfolio project. All data is synthetic, and there are no production users.** The dealership in the demo, Northgate Motors, is fictional.
 
